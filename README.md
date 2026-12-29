@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة graphql_core للغة APL
 
 نواة GraphQL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `graphql`.
